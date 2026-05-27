@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 6</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
+        .row { margin-bottom: 15px; display: flex; flex-direction: column; gap: 5px; }
+        input[type="text"], textarea, select { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+        .radio-group { display: flex; gap: 15px; }
+        button { padding: 10px 20px; background: #6f42c1; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 15px; }
+        #feedbacks-panel { margin-top: 40px; border-top: 2px solid #ccc; padding-top: 20px; display: none; }
+        .feedback-item { border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 6px; background: #fafafa; }
+        .fb-meta { font-weight: bold; margin-bottom: 8px; color: #555; }
+    </style>
+</head>
+<body>
+
+    <h2>Залишити відгук</h2>
+    <form id="feedback-form">
+        <div class="row">
+            <label for="fb-user">Your name:</label>
+            <input type="text" id="fb-user" required>
+        </div>
+        <div class="row">
+            <label>Your gender:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="fb-gender" value="Male" checked> Male</label>
+                <label><input type="radio" name="fb-gender" value="Female"> Female</label>
+            </div>
+        </div>
+        <div class="row">
+            <label for="fb-type">Type of feedback:</label>
+            <select id="fb-type">
+                <option value="Question">Question</option>
+                <option value="Error report">Error report</option>
+                <option value="Suggestion">Suggestion</option>
+            </select>
+        </div>
+        <div class="row">
+            <label for="fb-text">Your message:</label>
+            <textarea id="fb-text" rows="5" required></textarea>
+        </div>
+        <button type="submit">Submit feedback</button>
+    </form>
+
+    <div id="feedbacks-panel">
+        <h3>Всі відгуки:</h3>
+        <div id="feedbacks-container"></div>
+    </div>
+
+    <script src="pickme.js"></script>
+</body>
+</html>

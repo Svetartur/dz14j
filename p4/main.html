@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 4</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .creator-box { display: flex; gap: 15px; align-items: center; margin-bottom: 30px; }
+        .input-group { display: flex; align-items: center; gap: 5px; }
+        input[type="number"] { width: 60px; padding: 6px; }
+        button { padding: 8px 15px; background: #333; color: white; border: none; cursor: pointer; border-radius: 4px; }
+        .palette { display: flex; flex-wrap: wrap; gap: 20px; }
+        .color-card { width: 150px; border: 1px solid #ccc; border-radius: 6px; overflow: hidden; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .color-view { height: 100px; }
+        .color-text { padding: 10px; font-size: 13px; font-weight: bold; background: #fff; }
+    </style>
+</head>
+<body>
+
+    <div class="creator-box">
+        <div class="input-group">
+            <label>R:</label><input type="number" id="red-val" min="0" max="255" value="255">
+        </div>
+        <div class="input-group">
+            <label>G:</label><input type="number" id="green-val" min="0" max="255" value="99">
+        </div>
+        <div class="input-group">
+            <label>B:</label><input type="number" id="blue-val" min="0" max="255" value="71">
+        </div>
+        <button id="add-color-btn">Add color</button>
+    </div>
+
+    <div class="palette" id="palette-container">
+        <div class="color-card">
+            <div class="color-view" style="background-color: rgb(165, 42, 42);"></div>
+            <div class="color-text">RGB (165, 42, 42)</div>
+        </div>
+        <div class="color-card">
+            <div class="color-view" style="background-color: rgb(138, 43, 226);"></div>
+            <div class="color-text">RGB (138, 43, 226)</div>
+        </div>
+    </div>
+
+    <script src="pickme.js"></script>
+</body>
+</html>
