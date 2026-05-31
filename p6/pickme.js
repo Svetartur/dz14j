@@ -13,6 +13,7 @@ form.addEventListener('submit', function(event) {
     const item = document.createElement('div');
     item.className = 'feedback-item';
     
+    
     const meta = document.createElement('div');
     meta.className = 'fb-meta';
     meta.textContent = `${user} (${gender}) — [${type}]:`;
